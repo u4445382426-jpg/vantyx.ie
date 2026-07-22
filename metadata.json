@@ -1,0 +1,6 @@
+{
+  "name": "Vantyx",
+  "description": "Vantyx generates qualified leads for corporate and industrial companies across Ireland, UK, USA, Poland, and Canada. Pay-per-lead, no retainers, with a 1-month performance guarantee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

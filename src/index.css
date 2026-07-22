@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-vx-black: #0A0A0A;
+  --color-vx-black-soft: #141414;
+  --color-vx-yellow: #E5C158;
+  --color-vx-yellow-dark: #CBA135;
+  --color-vx-white: #FFFFFF;
+  --color-vx-grey-100: #B8B8B8;
+  --color-vx-grey-300: #6E6E6E;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #1F1F1F;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E5C158;
+}
+
+/* Custom animations for yellow glows and text animations */
+@keyframes sweep {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-sweep {
+  background: linear-gradient(90deg, transparent, rgba(229, 193, 88, 0.15), transparent);
+  background-size: 200% 100%;
+  animation: sweep 3s infinite linear;
+}
+
+/* Custom marquee animations */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 40s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Flashy Gold 2px Divider Class */
+.flashy-gold-divider {
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(to right, transparent, #E5C158, transparent);
+  opacity: 0.85;
+}
+
+/* Animated Flashy Gold Text Effect */
+@keyframes gold-shine {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+.flashy-gold-text {
+  background: linear-gradient(
+    90deg,
+    #9A7B1C 0%,
+    #E5C158 25%,
+    #FFF5D6 50%,
+    #E5C158 75%,
+    #9A7B1C 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: gold-shine 4s linear infinite;
+  display: inline;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  gap: 2rem;
+  animation: marquee 35s linear infinite;
+}
+
+.marquee-container {
+  display: flex;
+  overflow: hidden;
+  user-select: none;
+  width: 100%;
+  mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+
